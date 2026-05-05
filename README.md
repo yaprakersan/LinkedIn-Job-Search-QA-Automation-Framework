@@ -1,4 +1,4 @@
-Tamam, sana daha sade, net ve recruiter-friendly bir README yazıyorum. Bunu direkt kullan 👇
+
 
 📌 LinkedIn Job Search QA Automation
 
